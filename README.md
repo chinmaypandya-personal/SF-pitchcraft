@@ -1,4 +1,4 @@
-# PitchCraft — Simform Presales Intelligence
+# PitchCraft — SF Presales Intelligence
 
 Deploy to Vercel in 3 steps — no coding required.
 
