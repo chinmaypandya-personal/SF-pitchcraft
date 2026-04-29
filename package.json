@@ -1,0 +1,8 @@
+{
+  "name": "simform-pitchcraft",
+  "version": "1.0.0",
+  "description": "Simform Presales Pitch Script Generator",
+  "engines": {
+    "node": "18.x"
+  }
+}
